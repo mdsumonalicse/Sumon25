@@ -1,0 +1,16 @@
+{
+  "short_name": "Smart Ecomarce",
+  "name": "Smart Ecomarce",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=200&auto=format&fit=crop",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
